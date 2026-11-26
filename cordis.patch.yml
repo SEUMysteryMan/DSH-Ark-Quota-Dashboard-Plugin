@@ -1,0 +1,3 @@
+- insert:
+    - id: ark-usage-hud
+      name: '@local/ark-usage-hud'

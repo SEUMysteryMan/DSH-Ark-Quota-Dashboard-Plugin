@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ark usage HUD",
+    "description": "Shows this month's token usage, Agent Plan remaining quota, and account balance for Volcano Ark in a persistent pill at the bottom-right of Harness. Data comes from the local Ark CLI and refreshes every 60 seconds; click the pill for plan periods, token breakdown, and free quota. The plugin exposes only aggregated data to the local Harness page and never stores or forwards your API key."
+  }
+}
